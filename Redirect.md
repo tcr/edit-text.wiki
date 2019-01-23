@@ -1,0 +1,1 @@
+Check out http://docs.edit.io/ for documentation and a Getting Started guide.
