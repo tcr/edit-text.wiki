@@ -1,1 +1,1 @@
-Welcome to the edit-text wiki!
+Check out http://docs.edit.io/ for documentation and a Getting Started guide.
